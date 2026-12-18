@@ -8,7 +8,7 @@ CTXMAMLocalAuth is responsible for enforcing device passcode and max offline per
     s.homepage         = 'https://github.com/citrix/citrix-mam-sdks'
     s.author           = 'Cloud Software Group, Inc.'
     s.module_name      = s.name
-    s.platform         = :ios, "12.0"
+    s.platform         = :ios, '16.6'
     s.license = {
         :text => "https://developer.cloud.com/citrix-api-terms-of-use",
         :type => "Custom"

@@ -7,7 +7,7 @@ CTXMAMContainment framework is responsible for controlling access to various dev
                        DESC
     s.homepage         = 'https://github.com/citrix/citrix-mam-sdks'
     s.author           = 'Cloud Software Group, Inc.'
-    s.platform         = :ios, "12.0"
+    s.platform         = :ios, '16.6'
     s.module_name      = s.name
     s.license = {
         :text => "https://developer.cloud.com/citrix-api-terms-of-use",

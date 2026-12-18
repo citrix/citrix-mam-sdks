@@ -7,7 +7,7 @@ Pod::Spec.new do |s|
 This pod provides the core functionality for the Citrix MAM SDK. See https://developer.cloud.com/citrixworkspace/mobile-application-integration to learn more.
     DESC
     s.homepage     = 'https://github.com/citrix/citrix-mam-sdks'
-    s.platform     = :ios, '12.0'
+    s.platform     = :ios, '16.6'
     s.license = {
         :type => "https://developer.cloud.com/citrix-api-terms-of-use",
         :text => "Custom"

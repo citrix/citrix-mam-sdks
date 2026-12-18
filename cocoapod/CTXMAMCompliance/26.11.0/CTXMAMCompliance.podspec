@@ -7,7 +7,7 @@ CTXMAMCompliance is responsible for ensuring that the device is compliant with t
                        DESC
     s.homepage         = 'https://github.com/citrix/citrix-mam-sdks'
     s.author           = 'Cloud Software Group, Inc.'
-    s.platform         = :ios, "12.0"
+    s.platform         = :ios, '16.6'
     s.module_name      = s.name
     s.requires_arc     = true
     s.license = {
